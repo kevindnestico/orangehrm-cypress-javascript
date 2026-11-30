@@ -1,1 +1,0 @@
-{"id":"0e96baa1af8d1f2c9ee5a36282c43515.5b29cebc34bf750c6f10fd621cefe201","fullName":"orangehrm-cypress-javascript:cypress/e2e/auth/login.cy.js#Login rejects invalid credentials shows an error for username surrounded by spaces","name":"shows an error for username surrounded by spaces","status":"passed","testResultsByEnv":{"default":"93294bba7a7813b5936ca5e135c18867"}}
