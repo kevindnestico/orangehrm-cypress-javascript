@@ -1,0 +1,1 @@
+{"id":"b2ed1033c3c8829d591c525b4f86f0eb.2d27452c87c120bb6fc5542ebb0d0eea","fullName":"orangehrm-cypress-javascript:cypress/e2e/dashboard/navigation.cy.js#Dashboard and navigation as an ESS (non-admin) user cannot call admin-only API endpoints","name":"cannot call admin-only API endpoints","status":"passed","testResultsByEnv":{"default":"0a947ecae95fefb2da9f6ff132e7fce9"}}

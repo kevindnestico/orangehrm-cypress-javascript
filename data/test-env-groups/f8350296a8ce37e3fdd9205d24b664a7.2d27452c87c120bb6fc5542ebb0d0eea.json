@@ -1,0 +1,1 @@
+{"id":"f8350296a8ce37e3fdd9205d24b664a7.2d27452c87c120bb6fc5542ebb0d0eea","fullName":"orangehrm-cypress-javascript:cypress/e2e/auth/login.cy.js#Login usernames are case-insensitive logs in with a lowercase username","name":"logs in with a lowercase username","status":"passed","testResultsByEnv":{"default":"dc30bebf0d05ad9f7c1671d6855393a7"}}

@@ -1,1 +1,0 @@
-{"id":"684c8490fa3822fa40aac9df3b075fe8.1f7c8e071d30430e056fad3a364dc8e6","fullName":"orangehrm-cypress-javascript:cypress/e2e/auth/session.cy.js#Session and access control with a session keeps the user logged in after a reload","name":"keeps the user logged in after a reload","status":"passed","testResultsByEnv":{"default":"0f926d4ab826eaa50e46a7572270a0c7"}}
